@@ -1,0 +1,103 @@
+
+<html>
+  <head>
+  <style>
+    .hide{
+        border: 20px;
+        background-color: aquamarine;
+        
+    }
+    
+    </style>
+    </head>
+
+    <body>
+<div class="one">
+  <h1>1</h1>
+  <p id="demo1">JavaScript can change the style of an HTML element.</p>
+  <button type="button" onclick="myFunction1()">Click Me!</button>
+</div>
+
+<div class="two">
+  <h1>2</h1>
+  <p id="demo2">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Repellat in numquam aliquid, ex delectus esse quibusdam consequatur, ipsa, rerum ipsum officiis dignissimos optio repudiandae amet eum fuga sit omnis accusamus?</p>
+  <button type="button" onclick="myFunction2()">Click Me!</button>
+</div>
+
+<script>
+function myFunction1() {
+  const el = document.getElementById("demo1");
+  el.style.fontSize = "25px"; 
+  el.style.color = "red";
+  el.style.backgroundColor = "yellow";
+}
+
+function myFunction2() { 
+  document.getElementById("demo2").innerHTML = "Hello ";
+}
+</script>
+ 
+<div class="three">
+     <h1>3</h1>
+     <div class="hide">
+  <p>This is some text inside the div.</p>
+</div>
+  <button onclick="toggleText(this)">Hide Text</button>
+
+
+<script>
+function toggleText(button) {
+  const paragraph = button.previousElementSibling;
+  
+  if (paragraph.style.display === "none") {
+    paragraph.style.display = "block";      
+    button.innerText = "Hide Text";          
+  } else {
+    paragraph.style.display = "none";       
+    button.innerText = "Show Text";          
+  }
+}
+</script>
+
+</div>
+
+<div class="four">
+  <h2>4</h2>
+  <p>
+    <button onclick="hideLondon()">Hide London</button>
+  </p>
+
+  <div id="London" class="city">
+    <p>London is the capital city of England.</p>
+  </div>
+</div>
+
+<script>
+function hideLondon() {
+  document.getElementById("London").style.display = "none";
+}
+</script>
+
+
+
+</div>
+<div class="five">
+<h2>5</h2>
+
+<img id="myPic" src="img1.png" style="width:150px;"><br><br>
+
+<button onclick="changeImage()">Change Image</button>
+
+<script>
+function changeImage() {
+  const img = document.getElementById("myPic");
+  if (img.src.includes("img1.png")) {
+    img.src = "img2.png";
+  } else {
+    img.src = "img1.png";
+  }
+}
+</script>
+</div>
+</html>    
+</body>
