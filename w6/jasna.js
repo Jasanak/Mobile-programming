@@ -1,18 +1,26 @@
 
   // Import the functions you need from the SDKs you need
   import { initializeApp } from "https://www.gstatic.com/firebasejs/12.6.0/firebase-app.js";
-  import { getDatabase, ref, set, push, onValue, update, remove } from "https://www.gstatic.com/firebasejs/12.6.0/firebase-database.js";
+  import {
+    getDatabase,
+    ref,
+    set,
+    push,
+    onValue,
+    update,
+    remove,
+  } from "https://www.gstatic.com/firebasejs/12.6.0/firebase-database.js";
   // TODO: Add SDKs for Firebase products that you want to use
   // https://firebase.google.com/docs/web/setup#available-libraries
 
   // Your web app's Firebase configuration
   const firebaseConfig = {
-    apiKey: "AIzaSyCuO054SoDNuacgx9LJPFWqlWPAA4CiC-o",
-    authDomain: "user-database-e14d2.firebaseapp.com",
-    projectId: "user-database-e14d2",
-    storageBucket: "user-database-e14d2.firebasestorage.app",
-    messagingSenderId: "93535641948",
-    appId: "1:93535641948:web:508524de633de70b3f6199"
+    apiKey: "AIzaSyBwyhx9fIArBToZWMv5AXJqERcUd3VXs4E",
+    authDomain: "form-771c3.firebaseapp.com",
+    projectId: "form-771c3",
+    storageBucket: "form-771c3.firebasestorage.app",
+    messagingSenderId: "318423222522",
+    appId: "1:318423222522:web:765c6f212ef85d12aba143"
   };
 
 
