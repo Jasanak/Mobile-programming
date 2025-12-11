@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style>
+      .navbar {
+        background-color: #8d9bfa;
+        overflow: hidden;
+        display: flex;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        z-index: 1000;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+      }
+
+      .one {
+        color: white;
+        text-align: center;
+        padding: 14px 22px;
+        text-decoration: none;
+        font-size: 17px;
+        cursor: pointer;
+      }
+
+      .one:hover {
+        background-color: rgba(255, 255, 255, 0.2);
+        color: #fff;
+      }
+
+      .hamburger {
+        display: none;
+        margin-left: auto;
+        font-size: 28px;
+        cursor: pointer;
+        color: white;
+        padding: 10px 22px;
+      }
+
+      @media screen and (max-width: 600px) {
+        .navbar {
+          flex-direction: column;
+          align-items: flex-start;
+        }
+
+        .one {
+          display: none;
+          width: 100%;
+          text-align: left;
+          padding-left: 25px;
+        }
+
+        .hamburger {
+          display: block;
+        }
+
+        .navbar.active .one {
+          display: block;
+        }
+      }
+
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        text-align: center;
+        padding: 100px 20px;
+        background: linear-gradient(135deg, #e6dfe8, #D7E3FF);
+        min-height: 100vh;
+      }
+
+      h2 {
+        margin-top: 30px;
+        color: #333;
+      }
+
+      #photo {
+        width: 250px;
+        height: 250px;
+        margin-top: 20px;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+      }
+
+      #animateBtn {
+        margin-top: 20px;
+        padding: 12px 30px;
+        background-color: #4CAF50;
+        color: white;
+        border: none;
+        border-radius: 6px;
+        font-size: 16px;
+        cursor: pointer;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+      }
+
+      #animateBtn:hover {
+        background-color: #45a049;
+      }
+
+      #animateBtn:disabled {
+        background-color: #cccccc;
+        cursor: not-allowed;
+      }
+    </style>
+
+    <script>
+      function toggleMenu() {
+        document.getElementById("myNavbar").classList.toggle("active");
+      }
+    </script>
+  </head>
+  <body>
+    <div class="navbar" id="myNavbar">
+      <div class="one">Home</div>
+      <div class="one">About</div>
+      <div class="one">Services</div>
+      <div class="one">Contact</div>
+      <div class="one">Blog</div>
+      <span class="hamburger" onclick="toggleMenu()">&#9776;</span>
+    </div>
+
+    <h2>Image Animation</h2>
+    <img id="photo" src="ss1.png">
+    <br><br>
+    <button id="animateBtn">Start Animation</button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
